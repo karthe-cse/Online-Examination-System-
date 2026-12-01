@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225040173
+# Name:KARTHEESHWAR D J
+# Date:01-12-2026
 
 
 # AIM:
@@ -37,6 +37,7 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
+<img width="978" height="903" alt="image" src="https://github.com/user-attachments/assets/2d42785c-aafa-4c3b-97bc-3baff371e7f6" />
 
 
 
@@ -56,6 +57,7 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+<img width="1275" height="829" alt="image" src="https://github.com/user-attachments/assets/452f3967-fb7f-4229-96f2-f6edd371c4d5" />
 
 
 
@@ -64,6 +66,7 @@ Create detailed charts that…
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
+<img width="1043" height="719" alt="image" src="https://github.com/user-attachments/assets/f3707157-dc93-46cd-92ef-566a01ce95e6" />
 
 
 
@@ -79,6 +82,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1013" height="575" alt="image" src="https://github.com/user-attachments/assets/c4a218e4-24d6-40f4-bdd3-aa92aae94c20" />
 
 
 
@@ -94,6 +98,7 @@ Activity diagrams present a number of benefits to users. Consider creating an ac
 Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
+<img width="430" height="1001" alt="image" src="https://github.com/user-attachments/assets/d91505e5-31ac-4287-b82c-dfe40cb0bae0" />
 
 
 
@@ -116,6 +121,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="1046" height="919" alt="image" src="https://github.com/user-attachments/assets/540e88c2-9e60-4078-9fc5-4c68138e9d2d" />
 
 
 
